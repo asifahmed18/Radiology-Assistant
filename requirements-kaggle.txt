@@ -1,0 +1,16 @@
+# Dependencies for the Kaggle training/indexing notebooks (not needed on Vercel)
+torch
+torchvision
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+pillow
+nltk
+umap-learn
+onnx
+onnxruntime
+supabase
+python-dotenv

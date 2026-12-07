@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+env/
+
+# Environment & Secrets
+.env
+*.env
+supabase/.env
+upload_checkpoint.json
+
+# Heavy Binaries & Model Weights (Hosted externally on Kaggle / Supabase)
+*.pth
+*.pt
+*.onnx
+*.onnx.data
+*.npy
+*.zip
+.day1_artifacts/
+.day3_artifacts/
+_thumbs/
+thumbnails/
+
+# Vercel & Deployment
+.vercel/
+.vercelignore
+
+# System & Editor
+.DS_Store
+.vscode/
+.idea/
